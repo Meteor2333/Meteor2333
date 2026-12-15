@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;A goal is a dream with a deadline.&rdquo; &mdash; <footer>Napoleon Hill</footer></blockquote>*
+### *<blockquote>&ldquo;You are not only responsible for what you say, but also for what you do not say.&rdquo; &mdash; <footer>Martin Luther</footer></blockquote>*
