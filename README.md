@@ -6,7 +6,7 @@
   <img 
     src="metrics.svg"
     width="960"
-    height="954"
+    height="934"
     style="width:100%;height:100%"
     alt="Metrics"
   />
@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;A dream you dream alone is only a dream. A dream you dream together is reality.&rdquo; &mdash; <footer>Yoko Ono</footer></blockquote>*
+### *<blockquote>&ldquo;Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it&#039;s easy.&rdquo; &mdash; <footer>Robert Kiyosaki</footer></blockquote>*
