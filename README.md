@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it&#039;s easy.&rdquo; &mdash; <footer>Robert Kiyosaki</footer></blockquote>*
+### *<blockquote>&ldquo;Start the day with love, spend the day with love, fill the day with love and end the day with love.&rdquo; &mdash; <footer>Sathya Sai Baba</footer></blockquote>*
