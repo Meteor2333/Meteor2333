@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;Start the day with love, spend the day with love, fill the day with love and end the day with love.&rdquo; &mdash; <footer>Sathya Sai Baba</footer></blockquote>*
+### *<blockquote>&ldquo;Others have seen what is and asked why. I have seen what could be and asked why not&rdquo; &mdash; <footer>Pablo Picasso</footer></blockquote>*
