@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.&rdquo; &mdash; <footer>Mother Teresa</footer></blockquote>*
+### *<blockquote>&ldquo;Facts are the enemy of truth.&rdquo; &mdash; <footer>Miguel de Cervantes</footer></blockquote>*
