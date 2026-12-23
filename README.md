@@ -6,7 +6,7 @@
   <img 
     src="metrics.svg"
     width="960"
-    height="954"
+    height="934"
     style="width:100%;height:100%"
     alt="Metrics"
   />
@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;Facts are the enemy of truth.&rdquo; &mdash; <footer>Miguel de Cervantes</footer></blockquote>*
+### *<blockquote>&ldquo;You are not only responsible for what you say, but also for what you do not say.&rdquo; &mdash; <footer>Martin Luther</footer></blockquote>*
