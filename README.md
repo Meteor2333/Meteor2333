@@ -6,7 +6,7 @@
   <img 
     src="metrics.svg"
     width="960"
-    height="934"
+    height="954"
     style="width:100%;height:100%"
     alt="Metrics"
   />
@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;You are not only responsible for what you say, but also for what you do not say.&rdquo; &mdash; <footer>Martin Luther</footer></blockquote>*
+### *<blockquote>&ldquo;In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.&rdquo; &mdash; <footer>Eric Hoffer</footer></blockquote>*
