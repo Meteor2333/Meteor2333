@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;Change is hardest at the beginning, messiest in the middle and best at the end.&rdquo; &mdash; <footer>Robin Sharma</footer></blockquote>*
+### *<blockquote>&ldquo;Preoccupied with a single leaf you won&#039;t see the tree.&rdquo; &mdash; <footer>Unknown</footer></blockquote>*
