@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;It&#039;s your life-but only if you make it so.&rdquo; &mdash; <footer>Eleanor Roosevelt</footer></blockquote>*
+### *<blockquote>&ldquo;It is the power of thought that gives man power over nature.&rdquo; &mdash; <footer>Hans Christian Andersen</footer></blockquote>*
