@@ -6,7 +6,7 @@
   <img 
     src="metrics.svg"
     width="960"
-    height="954"
+    height="934"
     style="width:100%;height:100%"
     alt="Metrics"
   />
@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;The difference between winning and losing is most often not quitting.&rdquo; &mdash; <footer>Walt Disney</footer></blockquote>*
+### *<blockquote>&ldquo;Failure is feedback. Learn from it and move on.&rdquo; &mdash; <footer>Jack Butcher</footer></blockquote>*
