@@ -33,4 +33,4 @@
   <a href="https://www.autodesk.com/products/fusion-360/overview"><img src="assets/Fusion_360-0696D7.svg"/></a>
 </p>
 
-### *<blockquote>&ldquo;If the grass is greener on the other side, maybe that&#039;s because you&#039;re not taking good care of your grass.&rdquo; &mdash; <footer>Unknown</footer></blockquote>*
+### *<blockquote>&ldquo;Most people achieved their greatest success one step beyond what looked like their greatest failure.&rdquo; &mdash; <footer>Brian Tracy</footer></blockquote>*
